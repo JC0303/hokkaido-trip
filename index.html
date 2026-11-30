@@ -111,7 +111,7 @@ details summary{cursor:pointer;color:var(--accent);font-size:13.5px;margin-top:1
 
 <header class="hero">
   <h1>北海道獵熊團 ❄️ 詳細行程表</h1>
-  <div class="sub">2026/12/06（日）– 12/12（六）｜7 天 6 夜｜2 人｜桃園 ⇄ 新千歲 CTS｜整理日 2026/11/30</div>
+  <div class="sub">2026/12/06（日）– 12/12（六）｜7 天 6 夜｜2 人（旭川團、定山溪 4 人）｜桃園 ⇄ 新千歲 CTS｜最後更新 2026/11/30 晚上</div>
   <div class="hero-grid">
     <div><b>09:15 → 14:05</b><span>去程 桃園 T1 → 新千歲</span></div>
     <div><b>14:40</b><span>回程 12/12 新千歲起飛</span></div>
@@ -131,6 +131,17 @@ details summary{cursor:pointer;color:var(--accent);font-size:13.5px;margin-top:1
   <h2>狀態總覽</h2>
   <p class="lead">每一項行程都標了狀態：<span class="badge b-ok">✅ 已訂</span> <span class="badge b-warn">🟡 建議／未訂</span> <span class="badge b-risk">⚠️ 待查證</span> <span class="badge b-gap">○ 空白</span>（數字由下方行程資料自動計算）</p>
   <div class="kpis" id="kpis"></div>
+  <div class="card" style="margin-top:12px">
+    <b>🆕 11/30 晚上更新</b>
+    <ul style="margin:8px 0 0;padding-left:20px;font-size:14px;line-height:1.7">
+      <li><b>小樽 Authent 飯店 ✅</b>：Booking.com 訂房已確認（12/06–12/08），11/30 晚上自動扣款；12/03 起取消要收費。</li>
+      <li><b>Kiroro 巴士 ✅</b>：女友用她的手機訂好並確認了。只差請她再看一眼，回程是不是 <b>15:45</b> 那班（12 月上旬下午只有這班）。</li>
+      <li><b>Kiroro 滑雪 🟡</b>：兩人都學單板；上午 10:00–12:00 官方私人教練課（2 人 ¥55,000）。<b>12/03 確認纜車有開再訂</b>（11/30 纜車 0/9 還沒開）。JC 租雪衣＋雪具、女友只租雪具、兩人租安全帽、纜車票現場買；護目鏡雪場不租，出發前要買。兩人一天估 ¥111,000–121,000。</li>
+      <li><b>定山溪溫泉 🟡</b>：翠山亭官方回覆有刺青可以用私人湯。森乃湯 12/10 12:00 網路預約還沒開放，每天早上 9:47 自動檢查，一開放就直接訂並通知 JC。兩對情侶各一間：第 2 間 12/08 入住 FORZA 時請櫃台打電話問。</li>
+      <li><b>河童快線（往定山溪）</b>：前一天 17:00 截止，但 12/09 整天在旭川團上，所以要 <b>12/08 前</b>訂好。</li>
+      <li><b>札幌 FORZA</b>：確認信不在 JC 的信箱，應該是女友訂的，請她找出來確認 12/08–12/12。</li>
+    </ul>
+  </div>
 </section>
 
 <!-- MAP -->
@@ -198,8 +209,8 @@ details summary{cursor:pointer;color:var(--accent);font-size:13.5px;margin-top:1
     <table>
       <thead><tr><th>飯店</th><th>日期</th><th>晚數</th><th>位置</th><th>狀態</th></tr></thead>
       <tbody>
-        <tr><td><b>Authent Hotel Otaru</b><br><span style="color:var(--text-3);font-size:12.5px">小樽歐森飯店・禁菸雙人房・不含早餐</span></td><td>12/06–12/08</td><td class="num">2</td><td>小樽站步行約 5 分；Kiroro 巴士在門口附近（北洋銀行前）</td><td><span class="badge b-ok">✅ 已訂</span><br><span style="font-size:12px;color:var(--text-3)">舊資料：免費取消到 12/02 23:59（日本時間）</span></td></tr>
-        <tr><td><b>Hotel Forza Sapporo Station</b><br><span style="color:var(--text-3);font-size:12.5px">札幌 FORZA 飯店（札幌站前）</span></td><td>12/08–12/12</td><td class="num">4</td><td>札幌站步行約 5 分</td><td><span class="badge b-ok">✅ 已訂</span><br><span class="badge b-risk" style="margin-top:4px">⚠️ 還沒找到確認信</span></td></tr>
+        <tr><td><b>Authent Hotel Otaru</b><br><span style="color:var(--text-3);font-size:12.5px">小樽歐森飯店・禁菸雙人房・不含早餐</span></td><td>12/06–12/08</td><td class="num">2</td><td>小樽站步行約 5 分；Kiroro 巴士在門口附近（北洋銀行前）</td><td><span class="badge b-ok">✅ 已訂・已確認</span><br><span style="font-size:12px;color:var(--text-3)">Booking.com 11/30 晚自動扣款；12/03 起取消要收費</span></td></tr>
+        <tr><td><b>Hotel Forza Sapporo Station</b><br><span style="color:var(--text-3);font-size:12.5px">札幌 FORZA 飯店（札幌站前）</span></td><td>12/08–12/12</td><td class="num">4</td><td>札幌站步行約 5 分</td><td><span class="badge b-ok">✅ 已訂</span><br><span class="badge b-risk" style="margin-top:4px">⚠️ 確認信應在女友信箱，請她確認</span></td></tr>
       </tbody>
     </table>
   </div>
@@ -264,13 +275,17 @@ const DAYS = [
  {id:"d2", date:"12/07", dow:"一", title:"Kiroro 全天滑雪", stay:"Authent Hotel Otaru", color:"#f47230",
   items:[
    {s:"07:40",e:"08:05",type:"transit",move:1,t:"飯店 → 北洋銀行小樽中央分行前 步行約 5 分",jp:"北洋銀行小樽中央支店前",st:[]},
-   {s:"08:05",e:"09:15",type:"transit",t:"雪場巴士 小樽 → Kiroro",d:"約 70 分鐘。First Season 班次是 08:05（ChicTrip 寫的 08:03 是 12/19 後的班次）",st:["ok"]},
-   {s:"09:15",e:"15:30",type:"sight",t:"Kiroro 滑雪",jp:"キロロリゾート",d:"到了先租雪具、買纜車票。12 月初是雪季初期，不是所有雪道都開",st:["risk"]},
-   {s:"15:45",e:"16:45",type:"transit",t:"回程巴士 Kiroro → 小樽",d:"First Season 只有 15:45 這一班，約 16:45 到飯店（ChicTrip 寫 16:10 不對）",st:["risk"]},
+   {s:"08:05",e:"09:20",type:"transit",t:"雪場巴士 小樽 → Kiroro",d:"約 75 分鐘，09:20 到 Mountain Center。女友用她的手機訂好並確認（ChicTrip 寫的 08:03 是 12/19 後的班次）",st:["ok"]},
+   {s:"09:20",e:"10:00",type:"sight",t:"租雪具、買纜車一日券",jp:"キロロ レンタル",d:"JC：單板＋雪鞋＋雪衣套組；女友：單板＋雪鞋（自己有雪衣）；兩頂安全帽。纜車一日券每人 ¥5,800 現場買",st:["plan"]},
+   {s:"10:00",e:"12:00",type:"sight",t:"單板私人教練課（官方國際學校）",jp:"キロロ インターナショナルスクール",d:"2 人一組 ¥55,000。預約時 Request Instructor 寫 Chinese（不保證有中文教練）。7 天內取消收全額，所以 12/03 確認纜車有開再訂",st:["plan"]},
+   {s:"12:00",e:"13:00",type:"food",t:"午餐（雪場內）",st:[]},
+   {s:"13:00",e:"15:00",type:"sight",t:"自己練習，15:00 收板",d:"早季纜車 15:30 就停",st:[]},
+   {s:"15:00",e:"15:45",type:"sight",t:"還雪具、換衣服",st:[]},
+   {s:"15:45",e:"16:45",type:"transit",t:"回程巴士 Kiroro → 小樽",d:"12 月上旬下午只有 15:45 這一班，約 16:45 到飯店。已訂，請女友確認是這一班（ChicTrip 寫 16:10 不對）",st:["ok","risk"]},
    {s:"16:45",e:"18:30",type:"hotel",t:"回飯店休息、洗澡",st:[]},
    {s:"18:30",e:"20:00",type:"empty",t:"晚餐（還沒排）",d:"小樽站周邊或運河一帶",st:["gap"]}
   ],
-  notes:[{k:"todo",h:"還沒訂",b:"雪具租借＋纜車票；確認回程 15:45 那班是否已訂。"},{k:"alert",h:"12/03 確認",b:"Kiroro 是否已開放、開了哪些雪道。"},{k:"info",h:"穿著",b:"內層不要穿棉質，帶手套、護目鏡、行動電源。"}]
+  notes:[{k:"alert",h:"12/03 確認纜車有開再訂",b:"到 webstore.kiroro.co.jp/EN 訂上午單板私人課＋兩套雪具＋兩頂安全帽（雪具網路預訂 95 折，下方估算未含折扣）。"},{k:"todo",h:"出發前買",b:"護目鏡（雪場不出租）。兩人都要買（雪場不出租）。JC 手套自己有。"},{k:"info",h:"費用估算（2 人）",b:"約 ¥111,000–121,000：確定部分 ¥97,000，護目鏡和午餐是估的。纜車卡押金另收、會退。"}]
  },
  {id:"d3", date:"12/08", dow:"二", title:"小樽散步 → 移動到札幌", stay:"Hotel Forza 札幌站前", color:"#00b894",
   items:[
@@ -297,13 +312,13 @@ const DAYS = [
    {s:"18:00",e:"18:20",type:"transit",move:1,t:"回飯店",st:[]},
    {s:"18:30",e:"20:00",type:"empty",t:"晚餐（還沒排）",d:"札幌站周邊",st:["gap"]}
   ],
-  notes:[{k:"alert",h:"今天 17:00 前",b:"要預約明天的河童快線巴士（かっぱライナー）去定山溪。"},{k:"todo",h:"ChicTrip 要改",b:"ChicTrip 這天還是舊的市區計畫，要換成旭川團。"}]
+  notes:[{k:"alert",h:"河童快線要更早訂",b:"明天的河童快線（かっぱライナー）截止是今天 17:00，但今天整天在團上，所以 12/08 前就要訂好。"},{k:"todo",h:"ChicTrip 要改",b:"ChicTrip 這天還是舊的市區計畫，要換成旭川團（要開 Mac 的 Chrome 才能改）。"}]
  },
  {id:"d5", date:"12/10", dow:"四", title:"定山溪包湯 ＋ 藻岩山夜景", stay:"Hotel Forza 札幌站前", color:"#ee7fac",
   items:[
-   {s:"09:35",e:"10:35",type:"transit",t:"河童快線巴士 札幌 → 定山溪",jp:"かっぱライナー",d:"09:35 或 10:30 班，約 60 分鐘。需前一天 17:00 前預約",st:["plan"]},
+   {s:"09:35",e:"10:35",type:"transit",t:"河童快線巴士 札幌 → 定山溪",jp:"かっぱライナー",d:"09:35 或 10:30 班，約 60 分鐘。前一天 17:00 截止，但 12/09 整天在團上，所以 12/08 前訂好",st:["plan"]},
    {s:"10:35",e:"12:00",type:"empty",t:"午餐（還沒排）",d:"定山溪溫泉街",st:["gap"]},
-   {s:"12:00",e:"14:00",type:"sight",t:"翠山亭 森乃湯 包場私人湯",jp:"翠山亭 森乃湯",d:"2 小時 ¥8,800／組＋每人 ¥100 入湯稅。官方說有刺青可用私人湯。11/30 線上表單 12 月日期全是灰的",st:["plan","risk"]},
+   {s:"12:00",e:"14:00",type:"sight",t:"翠山亭 森乃湯 包場私人湯",jp:"翠山亭 森乃湯",d:"2 小時 ¥8,800／間＋每人 ¥100 入湯稅，現場付。翠山亭官方回覆：有刺青可以用私人湯。網路預約還沒開放，每天 9:47 自動檢查，一開放就訂 12:00 這場並通知 JC。兩對情侶各一間，第 2 間 12/08 請 FORZA 櫃台打電話問",st:["plan"]},
    {s:"14:00",e:"15:21",type:"sight",t:"溫泉街自由散步",d:"備案：白糸 14:00 場包場露天（第三方說不收刺青，需電話問）",st:[]},
    {s:"15:21",e:"16:21",type:"transit",t:"河童快線巴士 回札幌",d:"15:21 或 16:06 班，約 60 分鐘",st:["plan"]},
    {s:"16:30",e:"17:10",type:"transit",move:1,t:"地鐵南北線 → 市電 → 免費接駁 到藻岩山纜車站",d:"約 35–40 分（估算）；平日接駁 17:15 起",st:[]},
@@ -311,7 +326,7 @@ const DAYS = [
    {s:"18:30",e:"19:10",type:"transit",move:1,t:"回市區約 35–40 分（估算）",st:[]},
    {s:"19:15",e:"20:45",type:"empty",t:"晚餐（還沒排）",d:"薄野（すすきの）一帶",st:["gap"]}
   ],
-  notes:[{k:"todo",h:"包湯還沒訂",b:"若翠山亭表單仍滿，12/08 請 FORZA 櫃台幫忙打 011-598-2141。"},{k:"info",h:"累不累？",b:"前一天旭川團很早起，這天 09:35 和 10:30 兩班都可以，想睡晚一點選 10:30。"}]
+  notes:[{k:"todo",h:"包湯：自動預約中",b:"森乃湯一開放就自動訂；到 12/09 還沒開放會通知 JC。第 2 間（另一對情侶）和沒訂到的情況，12/08 請 FORZA 櫃台幫忙打 011-598-2141。"},{k:"info",h:"累不累？",b:"前一天旭川團很早起，這天 09:35 和 10:30 兩班都可以，想睡晚一點選 10:30。"}]
  },
  {id:"d6", date:"12/11", dow:"五", title:"札幌市區：神宮・市場・購物・聖誕市集", stay:"Hotel Forza 札幌站前", color:"#008a17",
   items:[
@@ -343,14 +358,14 @@ const MOVE_MIN = [115,140,130,320,210,90,45]; // 估算，路線總表 11/30
 
 const DEADLINES = [
  {d:"11/30",t:"札幌啤酒園 12/11 晚餐訂位",k:"risk",who:"現在"},
- {d:"12/02",t:"Authent 免費取消期限（舊資料，以訂單為準）",k:"gap",who:"12/02 23:59（日本時間）"},
- {d:"12/03",t:"確認 Kiroro 是否開放、開了哪些雪道",k:"warn",who:"12/03"},
- {d:"12/05",t:"Kiroro 雪具＋纜車票；確認回程 15:45 巴士已訂",k:"warn",who:"12/06 出發前"},
- {d:"12/05",t:"eSIM × 2；找出 FORZA 訂房確認信",k:"warn",who:"12/06 出發前"},
+ {d:"12/03",t:"小樽飯店 12/03 起取消要收費（不取消就不影響）",k:"gap",who:"12/03"},
+ {d:"12/03",t:"看 Kiroro 纜車有沒有開 → 開了就訂上午單板私人課＋兩套雪具＋安全帽",k:"warn",who:"12/03"},
+ {d:"12/05",t:"請女友確認 Kiroro 回程是 15:45 那班；找出 FORZA 訂房確認信",k:"warn",who:"12/06 出發前"},
+ {d:"12/05",t:"買 eSIM × 2、滑雪護目鏡",k:"warn",who:"12/06 出發前"},
  {d:"12/05",t:"查 Otaru Crown 拉麵週日營業時間",k:"warn",who:"12/06 出發前"},
  {d:"12/08",t:"若選螃蟹本家：HotPepper 訂 12/11 午餐",k:"warn",who:"12/08 前"},
- {d:"12/08",t:"翠山亭表單仍滿 → 請 FORZA 櫃台打電話",k:"warn",who:"12/08 入住時"},
- {d:"12/09",t:"預約 12/10 河童快線巴士（定山溪）",k:"risk",who:"12/09 17:00 前"},
+ {d:"12/08",t:"請 FORZA 櫃台打電話給翠山亭：第 2 間私人湯（森乃湯若還沒自動訂到也一起問）",k:"warn",who:"12/08 入住時"},
+ {d:"12/08",t:"預約 12/10 河童快線巴士（定山溪），12/09 整天在團上",k:"risk",who:"12/08 前"},
  {d:"12/11",t:"看 12/12 JR 停駛公告、決定 JR／計程車",k:"warn",who:"12/11 晚上"}
 ];
 
@@ -386,7 +401,7 @@ const ORDER=["transit","sight","food","hotel","empty"];
   txt(svg,150,290,"石狩灣",{"font-size":12,fill:"var(--text-3)"});
   const N={
     otaru:{p:P(43.19,141.00),n:"小樽",s:"住 12/06–12/08・運河・堺町通"},
-    kiroro:{p:P(43.07,140.98),n:"Kiroro 雪場",s:"12/07 滑雪・巴士約 70 分"},
+    kiroro:{p:P(43.07,140.98),n:"Kiroro 雪場",s:"12/07 滑雪・巴士約 75 分"},
     sapporo:{p:P(43.068,141.35),n:"札幌",s:"住 12/08–12/12・神宮・聖誕市集・啤酒園"},
     moiwa:{p:P(43.02,141.32),n:"藻岩山",s:"12/10 夜景"},
     joz:{p:P(42.965,141.16),n:"定山溪",s:"12/10 包場私人湯"},
@@ -398,7 +413,7 @@ const ORDER=["transit","sight","food","hotel","empty"];
   };
   const routes=[
     {day:0,path:["cts","otaru"],label:"D1 JR 80 分"},
-    {day:1,path:["otaru","kiroro"],label:"D2 巴士 70 分"},
+    {day:1,path:["otaru","kiroro"],label:"D2 巴士 75 分"},
     {day:2,path:["otaru","sapporo"],label:"D3 JR 約 40 分"},
     {day:3,path:["sapporo","zoo","aoi","ningle","sapporo"],label:"D4 旅行團"},
     {day:4,path:["sapporo","joz","sapporo","moiwa"],label:"D5"},
