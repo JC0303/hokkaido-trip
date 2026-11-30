@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>北海道獵熊團｜12/06–12/12 詳細行程</title>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f6f4ef; --surface:#ffffff; --surface-2:#f1efea; --line:#e3e0d8;
+  --text:#191919; --text-2:#5f5f5f; --text-3:#8a8a8a;
+  --c-transit:#257de0; --c-food:#f47230; --c-sight:#00b894; --c-hotel:#6a4ce2; --c-empty:#d9d6cf;
+  --ok:#0b8a3e; --ok-bg:#e3f4ea; --warn:#a86a00; --warn-bg:#fdf0d5; --risk:#c4321f; --risk-bg:#fbe3df; --gap:#6b6b6b; --gap-bg:#ecebe7;
+  --accent:#1757ac; --snow:#eaf2fb;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    color-scheme:dark;
+    --bg:#121212; --surface:#1c1c1c; --surface-2:#242424; --line:#333;
+    --text:#efefef; --text-2:#b0b0b0; --text-3:#8a8a8a;
+    --c-transit:#338ced; --c-food:#e76624; --c-sight:#00a888; --c-hotel:#9887ef; --c-empty:#3a3a3a;
+    --ok:#4cc77a; --ok-bg:#16301f; --warn:#e3a92b; --warn-bg:#352a12; --risk:#f07a6a; --risk-bg:#3a1c18; --gap:#a5a5a5; --gap-bg:#2a2a2a;
+    --accent:#6aabf1; --snow:#18222e;
+  }
+}
+:root[data-theme=dark]{
+    color-scheme:dark;
+    --bg:#121212; --surface:#1c1c1c; --surface-2:#242424; --line:#333;
+    --text:#efefef; --text-2:#b0b0b0; --text-3:#8a8a8a;
+    --c-transit:#338ced; --c-food:#e76624; --c-sight:#00a888; --c-hotel:#9887ef; --c-empty:#3a3a3a;
+    --ok:#4cc77a; --ok-bg:#16301f; --warn:#e3a92b; --warn-bg:#352a12; --risk:#f07a6a; --risk-bg:#3a1c18; --gap:#a5a5a5; --gap-bg:#2a2a2a;
+    --accent:#6aabf1; --snow:#18222e;
+}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.55;font-size:15px}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 80px}
+header.hero{background:linear-gradient(135deg,#0e3d7e 0%,#1b64be 55%,#6aabf1 100%);color:#fff;border-radius:20px;padding:30px 30px 26px;position:relative;overflow:hidden}
+header.hero::after{content:"❄ ❅ ❆ ❄ ❅";position:absolute;right:20px;top:14px;font-size:30px;opacity:.25;letter-spacing:10px}
+header.hero h1{margin:0 0 4px;font-size:30px;letter-spacing:.5px}
+header.hero .sub{opacity:.9;font-size:15px}
+.hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:20px}
+.hero-grid div{background:rgba(255,255,255,.14);border-radius:12px;padding:10px 14px}
+.hero-grid b{display:block;font-size:20px}
+.hero-grid span{font-size:12.5px;opacity:.88}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;margin:14px 0 4px;display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+nav.toc a{font-size:13px;text-decoration:none;color:var(--text);background:var(--surface);border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:30px}
+h2{font-size:21px;margin:0 0 4px}
+.lead{color:var(--text-2);margin:0 0 14px;font-size:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--text-2);margin:4px 0 10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.b-ok{color:var(--ok);background:var(--ok-bg)} .b-warn{color:var(--warn);background:var(--warn-bg)}
+.b-risk{color:var(--risk);background:var(--risk-bg)} .b-gap{color:var(--gap);background:var(--gap-bg)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi .n{font-size:28px;font-weight:700;line-height:1.1}
+.kpi .l{font-size:13px;color:var(--text-2)}
+.kpi .n.ok{color:var(--ok)} .kpi .n.warn{color:var(--warn)} .kpi .n.risk{color:var(--risk)} .kpi .n.gap{color:var(--gap)}
+svg text{font-family:inherit}
+.chart-wrap{position:relative;overflow-x:auto}
+.tip{position:fixed;pointer-events:none;background:var(--text);color:var(--bg);font-size:12.5px;padding:7px 10px;border-radius:8px;max-width:280px;opacity:0;transition:opacity .08s;z-index:50;line-height:1.45}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+/* day cards */
+.day{background:var(--surface);border:1px solid var(--line);border-radius:18px;margin-top:18px;overflow:hidden}
+.day-head{display:flex;gap:16px;align-items:center;padding:16px 18px;background:var(--surface-2);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.day-num{width:58px;height:58px;border-radius:14px;background:var(--accent);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;flex:none}
+.day-num small{font-size:11px;font-weight:500;opacity:.9}
+.day-num b{font-size:20px;line-height:1}
+.day-title{flex:1;min-width:220px}
+.day-title h3{margin:0;font-size:18px}
+.day-title .meta{font-size:13px;color:var(--text-2)}
+.day-strip{height:10px;display:flex;border-radius:6px;overflow:hidden;gap:2px;margin:12px 18px 0}
+.day-strip span{display:block;height:100%}
+.tl{list-style:none;margin:0;padding:10px 18px 6px}
+.tl li{display:grid;grid-template-columns:92px 26px 1fr;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);align-items:start}
+.tl li:last-child{border-bottom:0}
+.tl .t{font-variant-numeric:tabular-nums;font-weight:600;font-size:14px;color:var(--text)}
+.tl .t small{display:block;font-weight:400;color:var(--text-3);font-size:12px}
+.tl .ic{width:26px;height:26px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff}
+.tl .body b{font-size:15px}
+.tl .body .jp{font-size:12px;color:var(--text-3);margin-left:4px}
+.tl .body .d{font-size:13.5px;color:var(--text-2);margin-top:2px}
+.tl .body .badges{margin-top:5px;display:flex;gap:6px;flex-wrap:wrap}
+.tl li.move{grid-template-columns:92px 26px 1fr}
+.tl li.move .body b{font-weight:500;font-size:14px}
+.day-foot{padding:12px 18px 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;font-size:13.5px}
+.note{border-radius:10px;padding:10px 12px}
+.note.todo{background:var(--warn-bg)} .note.alert{background:var(--risk-bg)} .note.info{background:var(--snow)}
+.note b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12.5px;color:var(--text-2);font-weight:600;background:var(--surface-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.tips .card{padding:14px 16px}
+.tips .card b{display:block;margin-bottom:4px}
+.tips .card p{margin:0;font-size:13.5px;color:var(--text-2)}
+footer{margin-top:36px;font-size:12.5px;color:var(--text-3)}
+details summary{cursor:pointer;color:var(--accent);font-size:13.5px;margin-top:10px}
+@media print{nav.toc{display:none}.day{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>北海道獵熊團 ❄️ 詳細行程表</h1>
+  <div class="sub">2026/12/06（日）– 12/12（六）｜7 天 6 夜｜2 人｜桃園 ⇄ 新千歲 CTS｜整理日 2026/11/30</div>
+  <div class="hero-grid">
+    <div><b>09:15 → 14:05</b><span>去程 桃園 T1 → 新千歲</span></div>
+    <div><b>14:40</b><span>回程 12/12 新千歲起飛</span></div>
+    <div><b>小樽 2 晚</b><span>Authent Hotel Otaru（小樽歐森）12/06–12/08</span></div>
+    <div><b>札幌 4 晚</b><span>Hotel Forza 札幌站前 12/08–12/12</span></div>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#status">狀態總覽</a><a href="#map">路線圖</a><a href="#gantt">每日時間軸</a><a href="#charts">時間分配圖表</a>
+  <a href="#d1">D1</a><a href="#d2">D2</a><a href="#d3">D3</a><a href="#d4">D4</a><a href="#d5">D5</a><a href="#d6">D6</a><a href="#d7">D7</a>
+  <a href="#deadlines">待辦與期限</a><a href="#tips">冬季注意</a>
+</nav>
+
+<!-- STATUS -->
+<section id="status">
+  <h2>狀態總覽</h2>
+  <p class="lead">每一項行程都標了狀態：<span class="badge b-ok">✅ 已訂</span> <span class="badge b-warn">🟡 建議／未訂</span> <span class="badge b-risk">⚠️ 待查證</span> <span class="badge b-gap">○ 空白</span>（數字由下方行程資料自動計算）</p>
+  <div class="kpis" id="kpis"></div>
+</section>
+
+<!-- MAP -->
+<section id="map">
+  <h2>路線圖</h2>
+  <p class="lead">示意圖，依實際經緯度比例擺放（非精確地圖）。線的顏色代表第幾天，滑過地點看說明。</p>
+  <div class="card chart-wrap">
+    <div class="legend" id="mapLegend"></div>
+    <svg id="mapSvg" viewBox="0 0 760 560" width="100%" style="min-width:560px;display:block"></svg>
+  </div>
+</section>
+
+<!-- GANTT -->
+<section id="gantt">
+  <h2>每日時間軸（06:00–22:00）</h2>
+  <p class="lead">一眼看出每天哪裡在移動、哪裡在玩、哪裡還空著。滑過色塊看細節。藍色虛線＝日落約 16:00。</p>
+  <div class="card chart-wrap">
+    <div class="legend" id="ganttLegend"></div>
+    <svg id="ganttSvg" viewBox="0 0 1040 420" width="100%" style="min-width:760px;display:block"></svg>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section id="charts">
+  <h2>時間分配圖表</h2>
+  <div class="two">
+    <div class="card">
+      <b>每天時間花在哪（小時）</b>
+      <div class="legend" id="stackLegend"></div>
+      <div class="chart-wrap"><svg id="stackSvg" viewBox="0 0 500 320" width="100%" style="display:block"></svg></div>
+      <details><summary>看表格</summary><div id="stackTable"></div></details>
+    </div>
+    <div class="card">
+      <b>每天地面移動時間（分鐘，不含飛機）</b>
+      <div class="legend"><span>估算值，來自 11/30 路線總表；D4 含旅行團巴士約 5 小時</span></div>
+      <div class="chart-wrap"><svg id="moveSvg" viewBox="0 0 500 320" width="100%" style="display:block"></svg></div>
+      <details><summary>看表格</summary><div id="moveTable"></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- DAYS -->
+<section id="days">
+  <h2>每日詳細行程</h2>
+  <p class="lead">時間來源：ChicTrip「北海道獵熊團」（11/30 讀取）＋ 已訂內容＋ 規劃建議。標「估算」的移動時間未逐段查證。</p>
+  <div id="dayCards"></div>
+</section>
+
+<!-- DEADLINES -->
+<section id="deadlines">
+  <h2>待辦與期限</h2>
+  <p class="lead">依日期排列，今天是 11/30。</p>
+  <div class="card chart-wrap">
+    <svg id="dlSvg" viewBox="0 0 1040 150" width="100%" style="min-width:760px;display:block"></svg>
+  </div>
+  <div class="card" style="margin-top:12px;overflow-x:auto">
+    <table id="dlTable"></table>
+  </div>
+</section>
+
+<!-- HOTELS -->
+<section id="hotels">
+  <h2>住宿</h2>
+  <div class="card" style="overflow-x:auto">
+    <table>
+      <thead><tr><th>飯店</th><th>日期</th><th>晚數</th><th>位置</th><th>狀態</th></tr></thead>
+      <tbody>
+        <tr><td><b>Authent Hotel Otaru</b><br><span style="color:var(--text-3);font-size:12.5px">小樽歐森飯店・禁菸雙人房・不含早餐</span></td><td>12/06–12/08</td><td class="num">2</td><td>小樽站步行約 5 分；Kiroro 巴士在門口附近（北洋銀行前）</td><td><span class="badge b-ok">✅ 已訂</span><br><span style="font-size:12px;color:var(--text-3)">舊資料：免費取消到 12/02 23:59（日本時間）</span></td></tr>
+        <tr><td><b>Hotel Forza Sapporo Station</b><br><span style="color:var(--text-3);font-size:12.5px">札幌 FORZA 飯店（札幌站前）</span></td><td>12/08–12/12</td><td class="num">4</td><td>札幌站步行約 5 分</td><td><span class="badge b-ok">✅ 已訂</span><br><span class="badge b-risk" style="margin-top:4px">⚠️ 還沒找到確認信</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- TIPS -->
+<section id="tips">
+  <h2>冬季注意事項</h2>
+  <div class="tips">
+    <div class="card"><b>🚆 JR 停駛</b><p>大雪時 JR 北海道常在「前一天」公布隔天停駛。12/06、12/08、12/12 三段都靠 JR，前一晚和當天早上都要看。小樽↔札幌備案：高速おたる號巴士。</p></div>
+    <div class="card"><b>🌇 16:00 天黑</b><p>12 月上旬札幌約 16:00 日落、16:30 全黑。戶外景點排在下午 3 點前；藻岩山夜景 16:30 後就能看。</p></div>
+    <div class="card"><b>🧥 洋蔥式穿法</b><p>室內暖氣 25°C 以上：短袖＋發熱衣＋外套。暖暖包貼衣服、不貼皮膚。12/07 滑雪日內層不要穿棉質。</p></div>
+    <div class="card"><b>👟 防滑</b><p>鞋底要防滑或帶簡易冰爪——結冰路面滑倒是遊客最常見的受傷原因。</p></div>
+    <div class="card"><b>🔋 手機掉電</b><p>低溫下電量掉很快，行動電源放外套內袋。</p></div>
+    <div class="card"><b>🏬 百貨關門早</b><p>大丸 10:00–20:00、Stellar Place 10:00–21:00（已查）；三越約 19:00（未查證）。12/11 先逛百貨、後逛商場。</p></div>
+    <div class="card"><b>👃 乾燥</b><p>鼻孔口少量塗乳液；更穩是生理食鹽水噴霧、睡覺戴口罩、向飯店借加濕器。</p></div>
+    <div class="card"><b>♨️ 刺青與泡湯</b><p>只排「包場／私人湯」。翠山亭官方回覆：有刺青不能用大浴場，私人湯可以。</p></div>
+  </div>
+</section>
+
+<footer>
+  資料來源：ChicTrip「北海道獵熊團」（2026/11/30 讀取）、Trip.com 旭川一日遊訂單、Kiroro 雪場巴士訂位、專案內 11/26–11/30 查核紀錄。營業時間、班次與價格出發前請再以官網確認。
+</footer>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+/* ---------- DATA ---------- */
+const TYPES = {
+  transit:{name:"交通",      color:"var(--c-transit)", icon:"🚆"},
+  sight:  {name:"觀光・活動", color:"var(--c-sight)",   icon:"📍"},
+  food:   {name:"用餐",      color:"var(--c-food)",    icon:"🍜"},
+  hotel:  {name:"飯店",      color:"var(--c-hotel)",   icon:"🏨"},
+  empty:  {name:"空白",      color:"var(--c-empty)",   icon:"○"}
+};
+const STATUS = {
+  ok:  {cls:"b-ok",  txt:"✅ 已訂"},
+  done:{cls:"b-ok",  txt:"✅ 已查"},
+  plan:{cls:"b-warn",txt:"🟡 建議・未訂"},
+  open:{cls:"b-warn",txt:"🟡 未決定"},
+  risk:{cls:"b-risk",txt:"⚠️ 待查證"},
+  gap: {cls:"b-gap", txt:"○ 空白"}
+};
+// s/e = start/end "HH:MM"; type; st = status list; t = title; jp = Japanese name; d = detail; move = transfer row
+const DAYS = [
+ {id:"d1", date:"12/06", dow:"日", title:"抵達北海道 → 小樽", stay:"Authent Hotel Otaru", color:"#257de0",
+  items:[
+   {s:"06:30",e:"09:15",type:"transit",move:1,t:"桃園機場 T1 報到",st:[]},
+   {s:"09:15",e:"14:05",type:"transit",t:"✈ 桃園 T1 → 新千歲 CTS",d:"去程航班（當地時間 14:05 抵達）",st:["ok"]},
+   {s:"14:05",e:"15:50",type:"transit",move:1,t:"入境、領行李、買 JR 票",d:"約 1 小時 45 分緩衝",st:[]},
+   {s:"15:50",e:"17:10",type:"transit",t:"JR 特別快速 Airport 直達小樽",jp:"特別快速エアポート",d:"約 80 分鐘，不用轉車",st:["done"]},
+   {s:"17:10",e:"17:30",type:"transit",move:1,t:"小樽站 → 飯店 步行約 5 分",st:[]},
+   {s:"17:30",e:"18:00",type:"hotel",t:"Authent Hotel Otaru 入住",d:"放行李、換保暖衣物",st:["ok"]},
+   {s:"18:00",e:"18:10",type:"transit",move:1,t:"步行約 10 分（估算）",st:[]},
+   {s:"18:10",e:"19:35",type:"food",t:"晚餐：小樽 Crown 拉麵",jp:"Otaru Crown（蔵運）",d:"週日可能 16:30 就收，出發前要查；不行就改運河附近其他店",st:["risk"]},
+   {s:"19:35",e:"19:50",type:"transit",move:1,t:"步行約 10 分（估算）",st:[]},
+   {s:"19:50",e:"20:45",type:"sight",t:"小樽運河夜景",jp:"小樽運河",d:"煤氣燈＋雪景，晚上最漂亮",st:[]},
+   {s:"20:45",e:"21:00",type:"transit",move:1,t:"步行回飯店約 10 分",st:[]}
+  ],
+  notes:[{k:"alert",h:"出發前要查",b:"Otaru Crown 拉麵週日營業到幾點。"},{k:"info",h:"JR 提醒",b:"12/05 晚上先看 JR 北海道停駛公告。"}]
+ },
+ {id:"d2", date:"12/07", dow:"一", title:"Kiroro 全天滑雪", stay:"Authent Hotel Otaru", color:"#f47230",
+  items:[
+   {s:"07:40",e:"08:05",type:"transit",move:1,t:"飯店 → 北洋銀行小樽中央分行前 步行約 5 分",jp:"北洋銀行小樽中央支店前",st:[]},
+   {s:"08:05",e:"09:15",type:"transit",t:"雪場巴士 小樽 → Kiroro",d:"約 70 分鐘。First Season 班次是 08:05（ChicTrip 寫的 08:03 是 12/19 後的班次）",st:["ok"]},
+   {s:"09:15",e:"15:30",type:"sight",t:"Kiroro 滑雪",jp:"キロロリゾート",d:"到了先租雪具、買纜車票。12 月初是雪季初期，不是所有雪道都開",st:["risk"]},
+   {s:"15:45",e:"16:45",type:"transit",t:"回程巴士 Kiroro → 小樽",d:"First Season 只有 15:45 這一班，約 16:45 到飯店（ChicTrip 寫 16:10 不對）",st:["risk"]},
+   {s:"16:45",e:"18:30",type:"hotel",t:"回飯店休息、洗澡",st:[]},
+   {s:"18:30",e:"20:00",type:"empty",t:"晚餐（還沒排）",d:"小樽站周邊或運河一帶",st:["gap"]}
+  ],
+  notes:[{k:"todo",h:"還沒訂",b:"雪具租借＋纜車票；確認回程 15:45 那班是否已訂。"},{k:"alert",h:"12/03 確認",b:"Kiroro 是否已開放、開了哪些雪道。"},{k:"info",h:"穿著",b:"內層不要穿棉質，帶手套、護目鏡、行動電源。"}]
+ },
+ {id:"d3", date:"12/08", dow:"二", title:"小樽散步 → 移動到札幌", stay:"Hotel Forza 札幌站前", color:"#00b894",
+  items:[
+   {s:"08:30",e:"11:15",type:"empty",t:"上午（還沒排）",d:"退房、行李寄放在 Authent",st:["gap"]},
+   {s:"11:30",e:"13:00",type:"food",t:"cafe BAAL 早午餐",st:[]},
+   {s:"13:10",e:"13:50",type:"sight",t:"烏賊太郎本舖（海產伴手禮）",jp:"いか太郎本舗",d:"各點之間步行 5–10 分（估算）",st:[]},
+   {s:"13:55",e:"14:30",type:"sight",t:"北菓樓 本店",jp:"北菓楼",d:"泡芙、年輪蛋糕",st:[]},
+   {s:"14:36",e:"15:35",type:"sight",t:"堺町通商店街",jp:"堺町通り",st:[]},
+   {s:"15:38",e:"16:15",type:"sight",t:"小樽音樂盒堂 本館",jp:"小樽オルゴール堂",d:"16:15 前離開",st:[]},
+   {s:"16:15",e:"16:30",type:"transit",move:1,t:"計程車回飯店約 10 分（建議）",d:"走路是上坡雪地 25–30 分",st:["plan"]},
+   {s:"16:30",e:"17:15",type:"hotel",t:"Authent 取行李 → 小樽站",st:[]},
+   {s:"17:30",e:"18:15",type:"transit",t:"JR 快速 小樽 → 札幌",d:"約 35–45 分鐘",st:[]},
+   {s:"18:15",e:"18:30",type:"transit",move:1,t:"札幌站 → 飯店 步行約 5 分",st:[]},
+   {s:"18:30",e:"18:55",type:"hotel",t:"Hotel Forza 札幌站前 入住",st:["ok"]},
+   {s:"18:55",e:"19:05",type:"transit",move:1,t:"步行約 10 分（估算）",st:[]},
+   {s:"19:05",e:"20:30",type:"food",t:"晚餐：奧芝商店 湯咖哩 站前創成寺",jp:"奥芝商店",st:[]}
+  ],
+  notes:[{k:"info",h:"唯一換飯店日",b:"行李寄放在 Authent，16:15 從音樂盒堂離開才趕得上 17:30 JR。"},{k:"alert",h:"JR 提醒",b:"12/07 晚上看隔日 JR 停駛公告；備案高速おたる號巴士。"}]
+ },
+ {id:"d4", date:"12/09", dow:"三", title:"旭川一日遊（旅行團）", stay:"Hotel Forza 札幌站前", color:"#f2a600",
+  items:[
+   {s:"07:40",e:"07:50",type:"transit",move:1,t:"飯店 → 札幌站北口 步行約 10 分",st:[]},
+   {s:"07:50",e:"18:00",type:"sight",t:"Trip.com 旭川一日遊（4 人）",d:"札幌站北口團體巴士停車場 07:50 集合。行程：旭山動物園（含門票）・白金青池・白鬚瀑布・森林精靈露台，順序依旅行團。車上合計約 5 小時（估算）。約 18:00 解散",st:["ok"]},
+   {s:"18:00",e:"18:20",type:"transit",move:1,t:"回飯店",st:[]},
+   {s:"18:30",e:"20:00",type:"empty",t:"晚餐（還沒排）",d:"札幌站周邊",st:["gap"]}
+  ],
+  notes:[{k:"alert",h:"今天 17:00 前",b:"要預約明天的河童快線巴士（かっぱライナー）去定山溪。"},{k:"todo",h:"ChicTrip 要改",b:"ChicTrip 這天還是舊的市區計畫，要換成旭川團。"}]
+ },
+ {id:"d5", date:"12/10", dow:"四", title:"定山溪包湯 ＋ 藻岩山夜景", stay:"Hotel Forza 札幌站前", color:"#ee7fac",
+  items:[
+   {s:"09:35",e:"10:35",type:"transit",t:"河童快線巴士 札幌 → 定山溪",jp:"かっぱライナー",d:"09:35 或 10:30 班，約 60 分鐘。需前一天 17:00 前預約",st:["plan"]},
+   {s:"10:35",e:"12:00",type:"empty",t:"午餐（還沒排）",d:"定山溪溫泉街",st:["gap"]},
+   {s:"12:00",e:"14:00",type:"sight",t:"翠山亭 森乃湯 包場私人湯",jp:"翠山亭 森乃湯",d:"2 小時 ¥8,800／組＋每人 ¥100 入湯稅。官方說有刺青可用私人湯。11/30 線上表單 12 月日期全是灰的",st:["plan","risk"]},
+   {s:"14:00",e:"15:21",type:"sight",t:"溫泉街自由散步",d:"備案：白糸 14:00 場包場露天（第三方說不收刺青，需電話問）",st:[]},
+   {s:"15:21",e:"16:21",type:"transit",t:"河童快線巴士 回札幌",d:"15:21 或 16:06 班，約 60 分鐘",st:["plan"]},
+   {s:"16:30",e:"17:10",type:"transit",move:1,t:"地鐵南北線 → 市電 → 免費接駁 到藻岩山纜車站",d:"約 35–40 分（估算）；平日接駁 17:15 起",st:[]},
+   {s:"17:15",e:"18:30",type:"sight",t:"藻岩山夜景",jp:"もいわ山",d:"日本新三大夜景之一",st:["plan"]},
+   {s:"18:30",e:"19:10",type:"transit",move:1,t:"回市區約 35–40 分（估算）",st:[]},
+   {s:"19:15",e:"20:45",type:"empty",t:"晚餐（還沒排）",d:"薄野（すすきの）一帶",st:["gap"]}
+  ],
+  notes:[{k:"todo",h:"包湯還沒訂",b:"若翠山亭表單仍滿，12/08 請 FORZA 櫃台幫忙打 011-598-2141。"},{k:"info",h:"累不累？",b:"前一天旭川團很早起，這天 09:35 和 10:30 兩班都可以，想睡晚一點選 10:30。"}]
+ },
+ {id:"d6", date:"12/11", dow:"五", title:"札幌市區：神宮・市場・購物・聖誕市集", stay:"Hotel Forza 札幌站前", color:"#008a17",
+  items:[
+   {s:"08:30",e:"09:00",type:"transit",move:1,t:"地鐵東西線 → 圓山公園，再步行 15 分",d:"約 30 分",st:[]},
+   {s:"09:00",e:"10:30",type:"sight",t:"北海道神宮",jp:"北海道神宮",d:"雪中神社，早上人少",st:["plan"]},
+   {s:"10:30",e:"10:40",type:"transit",move:1,t:"計程車約 10 分 → 場外市場",st:[]},
+   {s:"10:45",e:"12:00",type:"food",t:"午餐：螃蟹（店家未決）",d:"根室杉山水產（場外市場）vs 札幌螃蟹本家 站前本店（12/08 前要用 HotPepper 訂）。想吃新鮮、非冷凍",st:["open"]},
+   {s:"12:00",e:"12:15",type:"transit",move:1,t:"地鐵東西線 → 大通 約 10 分",st:[]},
+   {s:"12:15",e:"16:30",type:"sight",t:"GU／UNIQLO 冬衣購物",d:"還沒排店家；先逛百貨（較早關）再逛商場",st:["gap"]},
+   {s:"16:30",e:"18:10",type:"sight",t:"札幌聖誕市集（大通西 1–2 丁目）",jp:"ミュンヘン・クリスマス市",d:"天黑後燈飾最好看",st:["plan"]},
+   {s:"18:10",e:"18:30",type:"transit",move:1,t:"計程車約 10–15 分",st:[]},
+   {s:"18:30",e:"20:30",type:"food",t:"晚餐：札幌啤酒園 成吉思汗烤肉",jp:"サッポロビール園",d:"可訂位，營業到 21:00",st:["risk"]},
+   {s:"20:30",e:"20:45",type:"transit",move:1,t:"計程車回飯店約 10 分",st:[]}
+  ],
+  notes:[{k:"alert",h:"現在就要訂",b:"札幌啤酒園訂位（還沒訂）。"},{k:"todo",h:"要決定",b:"午餐選哪家螃蟹；選螃蟹本家要 12/08 前訂。"},{k:"info",h:"JR 提醒",b:"今晚看明天 JR 停駛公告（明天要搭機）。"}]
+ },
+ {id:"d7", date:"12/12", dow:"六", title:"回台灣", stay:"—", color:"#6a4ce2",
+  items:[
+   {s:"08:00",e:"10:00",type:"empty",t:"早餐（還沒排）",d:"可以去二條市場吃海鮮丼",st:["gap"]},
+   {s:"10:00",e:"10:45",type:"hotel",t:"FORZA 退房",d:"10:45 前一定要出門；大雪要更早",st:[]},
+   {s:"10:45",e:"11:30",type:"transit",t:"JR 快速 Airport 札幌 → 新千歲",d:"約 37–40 分。JR 或計程車還沒決定",st:["open"]},
+   {s:"11:30",e:"14:40",type:"transit",move:1,t:"報到、托運、安檢、出境",d:"約 3 小時緩衝",st:[]},
+   {s:"14:40",e:"15:00",type:"transit",t:"✈ 新千歲 CTS 起飛 → 桃園",st:["ok"]}
+  ],
+  notes:[{k:"todo",h:"要決定",b:"去機場搭 JR 還是計程車。"},{k:"alert",h:"保守出發",b:"14:40 起飛，前一晚看 JR 公告；有停駛跡象就提早或改巴士／計程車。"}]
+ }
+];
+const MOVE_MIN = [115,140,130,320,210,90,45]; // 估算，路線總表 11/30
+
+const DEADLINES = [
+ {d:"11/30",t:"札幌啤酒園 12/11 晚餐訂位",k:"risk",who:"現在"},
+ {d:"12/02",t:"Authent 免費取消期限（舊資料，以訂單為準）",k:"gap",who:"12/02 23:59（日本時間）"},
+ {d:"12/03",t:"確認 Kiroro 是否開放、開了哪些雪道",k:"warn",who:"12/03"},
+ {d:"12/05",t:"Kiroro 雪具＋纜車票；確認回程 15:45 巴士已訂",k:"warn",who:"12/06 出發前"},
+ {d:"12/05",t:"eSIM × 2；找出 FORZA 訂房確認信",k:"warn",who:"12/06 出發前"},
+ {d:"12/05",t:"查 Otaru Crown 拉麵週日營業時間",k:"warn",who:"12/06 出發前"},
+ {d:"12/08",t:"若選螃蟹本家：HotPepper 訂 12/11 午餐",k:"warn",who:"12/08 前"},
+ {d:"12/08",t:"翠山亭表單仍滿 → 請 FORZA 櫃台打電話",k:"warn",who:"12/08 入住時"},
+ {d:"12/09",t:"預約 12/10 河童快線巴士（定山溪）",k:"risk",who:"12/09 17:00 前"},
+ {d:"12/11",t:"看 12/12 JR 停駛公告、決定 JR／計程車",k:"warn",who:"12/11 晚上"}
+];
+
+/* ---------- HELPERS ---------- */
+const NS="http://www.w3.org/2000/svg";
+const tip=document.getElementById("tip");
+function el(tag,attrs={},parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+function txt(parent,x,y,s,attrs={}){const t=el("text",Object.assign({x,y,"font-size":12,fill:"var(--text-2)"},attrs),parent);t.textContent=s;return t}
+function hm(s){const [h,m]=s.split(":").map(Number);return h+m/60}
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;moveTip(e)}
+function moveTip(e){const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX+14,y=e.clientY+14;if(x+w>innerWidth-8)x=e.clientX-w-14;if(y+h>innerHeight-8)y=e.clientY-h-14;tip.style.left=x+"px";tip.style.top=y+"px"}
+function hideTip(){tip.style.opacity=0}
+function hover(node,html){node.style.cursor="default";node.addEventListener("mouseenter",e=>showTip(e,html));node.addEventListener("mousemove",moveTip);node.addEventListener("mouseleave",hideTip)}
+function legend(id,keys){document.getElementById(id).innerHTML=keys.map(k=>`<span><i style="background:${TYPES[k].color}"></i>${TYPES[k].name}</span>`).join("")}
+const ORDER=["transit","sight","food","hotel","empty"];
+
+/* ---------- KPIs ---------- */
+(function(){
+  const all=DAYS.flatMap(d=>d.items.filter(i=>!i.move||i.st.length));
+  const c={ok:0,plan:0,risk:0,gap:0};
+  all.forEach(i=>{if(i.st.includes("ok"))c.ok++;if(i.st.includes("plan")||i.st.includes("open"))c.plan++;if(i.st.includes("risk"))c.risk++;if(i.st.includes("gap"))c.gap++});
+  const k=[[c.ok,"已訂項目（機票・飯店・巴士・旅行團）","ok"],[c.plan,"建議中／還沒決定","warn"],[c.risk,"要查證或確認","risk"],[c.gap,"空白時段（多是用餐）","gap"],[DEADLINES.length,"待辦事項（見下方期限）",""]];
+  document.getElementById("kpis").innerHTML=k.map(([n,l,cls])=>`<div class="kpi"><div class="n ${cls}">${n}</div><div class="l">${l}</div></div>`).join("");
+})();
+
+/* ---------- MAP ---------- */
+(function(){
+  const svg=document.getElementById("mapSvg");
+  const P=(lat,lon)=>[60+(lon-140.8)*335,40+(43.9-lat)*460];
+  // decorative sea label & grid
+  el("rect",{x:0,y:0,width:760,height:560,rx:14,fill:"var(--snow)"},svg);
+  txt(svg,40,60,"日本海",{"font-size":14,fill:"var(--text-3)","letter-spacing":"4"});
+  txt(svg,150,290,"石狩灣",{"font-size":12,fill:"var(--text-3)"});
+  const N={
+    otaru:{p:P(43.19,141.00),n:"小樽",s:"住 12/06–12/08・運河・堺町通"},
+    kiroro:{p:P(43.07,140.98),n:"Kiroro 雪場",s:"12/07 滑雪・巴士約 70 分"},
+    sapporo:{p:P(43.068,141.35),n:"札幌",s:"住 12/08–12/12・神宮・聖誕市集・啤酒園"},
+    moiwa:{p:P(43.02,141.32),n:"藻岩山",s:"12/10 夜景"},
+    joz:{p:P(42.965,141.16),n:"定山溪",s:"12/10 包場私人湯"},
+    cts:{p:P(42.79,141.69),n:"新千歲機場 CTS",s:"12/06 抵達・12/12 14:40 起飛"},
+    zoo:{p:P(43.768,142.48),n:"旭山動物園",s:"12/09 旅行團"},
+    aoi:{p:P(43.49,142.61),n:"白金青池・白鬚瀑布",s:"12/09 旅行團"},
+    ningle:{p:P(43.33,142.37),n:"森林精靈露台",s:"12/09 旅行團（富良野）"},
+    asahi:{p:P(43.77,142.36),n:"旭川",s:""}
+  };
+  const routes=[
+    {day:0,path:["cts","otaru"],label:"D1 JR 80 分"},
+    {day:1,path:["otaru","kiroro"],label:"D2 巴士 70 分"},
+    {day:2,path:["otaru","sapporo"],label:"D3 JR 約 40 分"},
+    {day:3,path:["sapporo","zoo","aoi","ningle","sapporo"],label:"D4 旅行團"},
+    {day:4,path:["sapporo","joz","sapporo","moiwa"],label:"D5"},
+    {day:6,path:["sapporo","cts"],label:"D7 JR 約 40 分"}
+  ];
+  // Taiwan arrow
+  const c=N.cts.p;
+  el("path",{d:`M${c[0]+180} ${c[1]+40} Q ${c[0]+90} ${c[1]+40} ${c[0]+8} ${c[1]+6}`,fill:"none",stroke:"var(--text-3)","stroke-width":2,"stroke-dasharray":"6 5"},svg);
+  txt(svg,c[0]+110,c[1]+58,"✈ 往返桃園",{"font-size":12.5,fill:"var(--text-2)"});
+  const offs=[0,0,0,0,0,0,0];
+  routes.forEach((r,ri)=>{
+    const col=DAYS[r.day].color;
+    const pts=r.path.map(k=>N[k].p);
+    let d="";
+    for(let i=0;i<pts.length;i++){
+      const [x,y]=pts[i];
+      if(i===0){d+=`M${x} ${y}`;continue}
+      const [px,py]=pts[i-1];const mx=(px+x)/2,my=(py+y)/2;const dx=x-px,dy=y-py;const len=Math.hypot(dx,dy)||1;
+      const bend=(r.day===4&&i===2)?-28:(r.day===4&&i===1?28:14);
+      d+=` Q ${mx-dy/len*bend} ${my+dx/len*bend} ${x} ${y}`;
+    }
+    const p=el("path",{d,fill:"none",stroke:col,"stroke-width":3,"stroke-linecap":"round",opacity:.9},svg);
+    const hit=el("path",{d,fill:"none",stroke:"transparent","stroke-width":14},svg);
+    const dd=DAYS[r.day];
+    hover(hit,`<b>${dd.date}（${dd.dow}）${dd.title}</b><br>${r.label}`);
+  });
+  Object.values(N).forEach(n=>{
+    if(!n.s)return;
+    const [x,y]=n.p;
+    const big=["otaru","sapporo"].includes(Object.keys(N).find(k=>N[k]===n));
+    const g=el("g",{},svg);
+    el("circle",{cx:x,cy:y,r:big?9:7,fill:"var(--surface)",stroke:"var(--text)","stroke-width":2.5},g);
+    if(big)el("circle",{cx:x,cy:y,r:3.5,fill:"var(--text)"},g);
+    const right=x<600;
+    txt(g,right?x+13:x-13,y+4,n.n,{"font-size":big?15:13,"font-weight":big?700:600,fill:"var(--text)","text-anchor":right?"start":"end",stroke:"var(--snow)","stroke-width":4,"paint-order":"stroke"});
+    el("circle",{cx:x,cy:y,r:16,fill:"transparent"},g);
+    hover(g,`<b>${n.n}</b><br>${n.s}`);
+  });
+  txt(svg,N.asahi.p[0]-6,N.asahi.p[1]-12,"旭川市",{"font-size":11,fill:"var(--text-3)","text-anchor":"end"});
+  // scale bar ~ 20km : 1° lon ≈ 81km at 43N -> 20km ≈ 0.247° ≈ 83px
+  el("line",{x1:600,y1:530,x2:683,y2:530,stroke:"var(--text-2)","stroke-width":2},svg);
+  txt(svg,641,522,"約 20 km",{"font-size":11,"text-anchor":"middle"});
+  document.getElementById("mapLegend").innerHTML=routes.map(r=>{const d=DAYS[r.day];return `<span><i style="background:${d.color}"></i>${d.date.replace("12/","D"+(r.day+1)+" ")}</span>`}).join("").replace(/D(\d) (\d+)/g,"D$1・12/$2");
+})();
+
+/* ---------- GANTT ---------- */
+(function(){
+  legend("ganttLegend",ORDER);
+  const svg=document.getElementById("ganttSvg");
+  const L=120,R=1020,T=34,rowH=50,h0=6,h1=22;
+  const X=h=>L+(h-h0)/(h1-h0)*(R-L);
+  for(let h=h0;h<=h1;h+=2){
+    el("line",{x1:X(h),x2:X(h),y1:T-6,y2:T+rowH*7,stroke:"var(--line)","stroke-width":1},svg);
+    txt(svg,X(h),T-12,String(h).padStart(2,"0")+":00",{"text-anchor":"middle","font-size":11.5});
+  }
+  el("line",{x1:X(16),x2:X(16),y1:T-6,y2:T+rowH*7,stroke:"var(--accent)","stroke-width":1.5,"stroke-dasharray":"4 4"},svg);
+  txt(svg,X(16)+4,T+rowH*7+14,"🌇 日落約 16:00",{"font-size":11,fill:"var(--accent)"});
+  DAYS.forEach((d,i)=>{
+    const y=T+i*rowH;
+    txt(svg,10,y+22,`D${i+1}  ${d.date}（${d.dow}）`,{"font-size":13,"font-weight":700,fill:"var(--text)"});
+    txt(svg,10,y+38,d.title.length>9?d.title.slice(0,9)+"…":d.title,{"font-size":11,fill:"var(--text-3)"});
+    el("rect",{x:L,y:y+8,width:R-L,height:rowH-18,rx:6,fill:"var(--surface-2)"},svg);
+    d.items.forEach(it=>{
+      let s=Math.max(hm(it.s),h0),e=Math.min(hm(it.e),h1);if(e<=s)return;
+      const x=X(s)+1,w=Math.max(X(e)-X(s)-2,2);
+      const r=el("rect",{x,y:y+8,width:w,height:rowH-18,rx:4,fill:TYPES[it.type].color},svg);
+      if(it.st.includes("gap")){r.setAttribute("fill","var(--c-empty)");r.setAttribute("stroke","var(--gap)");r.setAttribute("stroke-dasharray","3 3")}
+      const badges=it.st.map(k=>STATUS[k].txt).join("　");
+      hover(r,`<b>${it.s}–${it.e}　${it.t}</b>${it.d?"<br>"+it.d:""}${badges?"<br>"+badges:""}`);
+      if(w>58&&!it.move){
+        const label=it.t.replace(/^✈ /,"✈").replace(/（.*?）/g,"");
+        const max=Math.floor(w/12.5);
+        txt(svg,x+5,y+rowH/2+3,label.length>max?label.slice(0,Math.max(max-1,1))+"…":label,{"font-size":11.5,fill:it.type==="empty"?"var(--text-2)":"#fff","pointer-events":"none"});
+      }
+    });
+  });
+})();
+
+/* ---------- STACKED HOURS ---------- */
+(function(){
+  legend("stackLegend",ORDER);
+  const svg=document.getElementById("stackSvg");
+  const data=DAYS.map(d=>{const o={transit:0,sight:0,food:0,hotel:0,empty:0};d.items.forEach(it=>{let s=hm(it.s),e=hm(it.e);o[it.type]+=Math.max(e-s,0)});return o});
+  const L=40,R=490,T=16,B=280,max=16;
+  const Y=v=>B-v/max*(B-T);
+  for(let v=0;v<=max;v+=4){el("line",{x1:L,x2:R,y1:Y(v),y2:Y(v),stroke:"var(--line)"},svg);txt(svg,L-8,Y(v)+4,v,{"text-anchor":"end","font-size":11})}
+  const bw=(R-L)/7*0.58;
+  data.forEach((o,i)=>{
+    const cx=L+(i+.5)*(R-L)/7;let acc=0;
+    const segs=ORDER.filter(k=>o[k]>0);
+    segs.forEach((k,si)=>{
+      const v=o[k];const y1=Y(acc+v),y0=Y(acc);
+      const top=si===segs.length-1;
+      const h=Math.max(y0-y1-(top?0:2),1);
+      const r=el("path",{d:top?`M${cx-bw/2} ${y0} V${y1+4} Q${cx-bw/2} ${y1} ${cx-bw/2+4} ${y1} H${cx+bw/2-4} Q${cx+bw/2} ${y1} ${cx+bw/2} ${y1+4} V${y0} Z`:`M${cx-bw/2} ${y0} V${y0-h} H${cx+bw/2} V${y0} Z`,fill:TYPES[k].color},svg);
+      hover(r,`<b>D${i+1} ${DAYS[i].date}</b><br>${TYPES[k].name}：${v.toFixed(1)} 小時`);
+      acc+=v;
+    });
+    const tot=ORDER.reduce((a,k)=>a+o[k],0);
+    txt(svg,cx,Y(acc)-6,tot.toFixed(1),{"text-anchor":"middle","font-size":11,fill:"var(--text)"});
+    txt(svg,cx,B+16,`D${i+1}`,{"text-anchor":"middle","font-size":12,"font-weight":600,fill:"var(--text)"});
+    txt(svg,cx,B+30,DAYS[i].date,{"text-anchor":"middle","font-size":10.5});
+  });
+  document.getElementById("stackTable").innerHTML=`<table><thead><tr><th>天</th>${ORDER.map(k=>`<th class="num">${TYPES[k].name}</th>`).join("")}</tr></thead><tbody>${data.map((o,i)=>`<tr><td>D${i+1} ${DAYS[i].date}</td>${ORDER.map(k=>`<td class="num">${o[k].toFixed(1)}</td>`).join("")}</tr>`).join("")}</tbody></table><p style="font-size:12px;color:var(--text-3)">計算方式：上方每日行程各時段相加（小時）。D1、D7 交通含飛機與機場時間。</p>`;
+})();
+
+/* ---------- MOVE MINUTES ---------- */
+(function(){
+  const svg=document.getElementById("moveSvg");
+  const L=40,R=490,T=16,B=280,max=350;
+  const Y=v=>B-v/max*(B-T);
+  for(let v=0;v<=max;v+=100){el("line",{x1:L,x2:R,y1:Y(v),y2:Y(v),stroke:"var(--line)"},svg);txt(svg,L-8,Y(v)+4,v,{"text-anchor":"end","font-size":11})}
+  const bw=(R-L)/7*0.5;
+  MOVE_MIN.forEach((v,i)=>{
+    const cx=L+(i+.5)*(R-L)/7,y=Y(v);
+    const r=el("path",{d:`M${cx-bw/2} ${B} V${y+4} Q${cx-bw/2} ${y} ${cx-bw/2+4} ${y} H${cx+bw/2-4} Q${cx+bw/2} ${y} ${cx+bw/2} ${y+4} V${B} Z`,fill:i===3||i===4?"var(--accent)":"var(--c-transit)"},svg);
+    hover(r,`<b>D${i+1} ${DAYS[i].date} ${DAYS[i].title}</b><br>地面移動約 ${v} 分（${(v/60).toFixed(1)} 小時，估算）`);
+    txt(svg,cx,y-6,v,{"text-anchor":"middle","font-size":11.5,"font-weight":600,fill:"var(--text)"});
+    txt(svg,cx,B+16,`D${i+1}`,{"text-anchor":"middle","font-size":12,"font-weight":600,fill:"var(--text)"});
+    txt(svg,cx,B+30,DAYS[i].date,{"text-anchor":"middle","font-size":10.5});
+  });
+  txt(svg,L+(3.5+.5)*(R-L)/7,Y(320)-22,"D4–D5 連兩天移動最多",{"text-anchor":"middle","font-size":11,fill:"var(--text-2)"});
+  document.getElementById("moveTable").innerHTML=`<table><thead><tr><th>天</th><th class="num">分鐘</th><th class="num">小時</th></tr></thead><tbody>${MOVE_MIN.map((v,i)=>`<tr><td>D${i+1} ${DAYS[i].date} ${DAYS[i].title}</td><td class="num">${v}</td><td class="num">${(v/60).toFixed(1)}</td></tr>`).join("")}<tr><td><b>合計</b></td><td class="num"><b>${MOVE_MIN.reduce((a,b)=>a+b,0)}</b></td><td class="num"><b>${(MOVE_MIN.reduce((a,b)=>a+b,0)/60).toFixed(1)}</b></td></tr></tbody></table><p style="font-size:12px;color:var(--text-3)">估算值（11/30 路線總表），未逐段查證。</p>`;
+})();
+
+/* ---------- DAY CARDS ---------- */
+(function(){
+  const host=document.getElementById("dayCards");
+  host.innerHTML=DAYS.map((d,i)=>{
+    const span=d.items.reduce((a,it)=>a+Math.max(hm(it.e)-hm(it.s),0),0);
+    const strip=d.items.map(it=>`<span title="${it.t}" style="flex:${Math.max(hm(it.e)-hm(it.s),0.05)};background:${it.st.includes("gap")?"var(--c-empty)":TYPES[it.type].color}"></span>`).join("");
+    const rows=d.items.map(it=>{
+      const ty=TYPES[it.type];
+      const bg=it.st.includes("gap")?"var(--gap)":ty.color;
+      const icon=it.t.startsWith("✈")?"✈":(it.move?"→":ty.icon);
+      const badges=it.st.length?`<div class="badges">${it.st.map(k=>`<span class="badge ${STATUS[k].cls}">${STATUS[k].txt}</span>`).join("")}</div>`:"";
+      return `<li class="${it.move?"move":""}"><div class="t">${it.s}<small>→ ${it.e}</small></div><div class="ic" style="background:${bg};${it.move?"opacity:.75":""}">${icon}</div><div class="body"><b>${it.t.replace(/^✈ /,"")}</b>${it.jp?`<span class="jp">${it.jp}</span>`:""}${it.d?`<div class="d">${it.d}</div>`:""}${badges}</div></li>`;
+    }).join("");
+    const notes=d.notes.map(n=>`<div class="note ${n.k}"><b>${n.k==="alert"?"⚠️ ":n.k==="todo"?"📝 ":"ℹ️ "}${n.h}</b>${n.b}</div>`).join("");
+    return `<article class="day" id="${d.id}">
+      <div class="day-head"><div class="day-num" style="background:${d.color}"><small>DAY</small><b>${i+1}</b></div>
+      <div class="day-title"><h3>${d.date}（${d.dow}）${d.title}</h3><div class="meta">🏨 ${d.stay}　·　🚆 地面移動約 ${MOVE_MIN[i]} 分（估算）　·　⏱ ${d.items[0].s}–${d.items[d.items.length-1].e}</div></div></div>
+      <div class="day-strip">${strip}</div>
+      <ul class="tl">${rows}</ul>
+      <div class="day-foot">${notes}</div></article>`;
+  }).join("");
+})();
+
+/* ---------- DEADLINES ---------- */
+(function(){
+  const svg=document.getElementById("dlSvg");
+  const days=["11/30","12/01","12/02","12/03","12/04","12/05","12/06","12/07","12/08","12/09","12/10","12/11","12/12"];
+  const L=30,R=1010,y=70;
+  const X=i=>L+i*(R-L)/(days.length-1);
+  el("rect",{x:X(6)-12,y:y-40,width:X(12)-X(6)+24,height:80,rx:10,fill:"var(--snow)"},svg);
+  txt(svg,(X(6)+X(12))/2,y-26,"🧳 旅行期間",{"text-anchor":"middle","font-size":12,fill:"var(--accent)","font-weight":600});
+  el("line",{x1:L,x2:R,y1:y,y2:y,stroke:"var(--text-3)","stroke-width":2},svg);
+  days.forEach((d,i)=>{
+    el("line",{x1:X(i),x2:X(i),y1:y-5,y2:y+5,stroke:"var(--text-3)"},svg);
+    txt(svg,X(i),y+24,d,{"text-anchor":"middle","font-size":11.5,fill:i===0?"var(--text)":"var(--text-2)","font-weight":i===0?700:400});
+  });
+  txt(svg,X(0),y+40,"今天",{"text-anchor":"middle","font-size":11,fill:"var(--risk)","font-weight":700});
+  const groups={};DEADLINES.forEach(x=>{(groups[x.d]=groups[x.d]||[]).push(x)});
+  Object.entries(groups).forEach(([d,list])=>{
+    const i=days.indexOf(d);
+    const worst=list.some(x=>x.k==="risk")?"risk":list.some(x=>x.k==="warn")?"warn":"gap";
+    const col=`var(--${worst})`;
+    const g=el("g",{},svg);
+    el("circle",{cx:X(i),cy:y,r:10,fill:col,stroke:"var(--surface)","stroke-width":2},g);
+    txt(g,X(i),y+4,list.length,{"text-anchor":"middle","font-size":11,"font-weight":700,fill:"#fff"});
+    el("circle",{cx:X(i),cy:y,r:18,fill:"transparent"},g);
+    hover(g,`<b>${d}</b><br>${list.map(x=>"• "+x.t).join("<br>")}`);
+  });
+  document.getElementById("dlTable").innerHTML=`<thead><tr><th>期限</th><th>事項</th><th>急迫度</th></tr></thead><tbody>${DEADLINES.map(x=>`<tr><td style="white-space:nowrap">${x.who}</td><td>${x.t}</td><td><span class="badge ${x.k==="risk"?"b-risk":x.k==="warn"?"b-warn":"b-gap"}">${x.k==="risk"?"⚠️ 急":x.k==="warn"?"🟡 要做":"○ 參考"}</span></td></tr>`).join("")}</tbody>`;
+})();
+</script>
+</body>
+</html>
